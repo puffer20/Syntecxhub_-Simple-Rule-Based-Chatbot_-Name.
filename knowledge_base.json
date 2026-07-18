@@ -1,0 +1,7 @@
+{
+  "python": "Python is a popular, readable programming language used for web development, automation, data science, and AI.",
+  "artificial intelligence ai": "Artificial intelligence (AI) is the field of creating systems that can perform tasks commonly associated with human intelligence.",
+  "machine learning": "Machine learning is a branch of AI in which models learn patterns from data to make predictions or decisions.",
+  "rule based chatbot": "A rule-based chatbot selects a response using predefined patterns, keywords, and rules rather than generating an answer from a language model.",
+  "this project": "This project is a simple console chatbot. It supports greetings, help, small talk, knowledge-base answers, and conversation logging."
+}
